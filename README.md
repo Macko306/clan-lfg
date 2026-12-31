@@ -3,6 +3,14 @@
 A RuneLite plugin for clans and friends groups. It's intended to make grouping easier. You pick the content you're up for, add a short message if you
 like, and everyone in your group can see who is online and what content they want to send.
 
+## Screenshots
+
+| Join or create a group | Pick what you're open to | See who else is open |
+|:---:|:---:|:---:|
+| <img src="images/join.png" width="225" alt="The join screen, with a group name, an optional password and buttons to join or create a group"> | <img src="images/picks.png" width="225" alt="Content buttons with ToB, ToA and Nex picked, and a short message"> | <img src="images/whos-open.png" width="225" alt="Group members listed under the content they are open to, with their world, time left and message"> |
+
+The players shown are made up.
+
 ## What it does
 
 - **Pick what you're open to.** Content is grouped: Raids (CoX, ToB, ToA, TFA), Group bosses (GWD, Royal Titans,
